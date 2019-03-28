@@ -1,1 +1,3 @@
-Welcome to the LEECH wiki!
+# Welcome to the LEECH wiki!
+
+## VISIT "Readme.md" FOR DETAILS and SCREENSHOT SECTIONS OF WIKI FOR SCREENSHOTS
